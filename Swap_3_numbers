@@ -1,0 +1,10 @@
+No_1 = int(input("Enter a number:"))
+No_2 = int(input("Enter a number:"))
+No_3 = int(input("Enter a number:"))
+
+No_1, No_2, No_3 = No_2, No_3, No_1
+
+print("After swapping these number the results are different:")
+print("Now the first inputted number is", No_2)
+print("Now the second inputted number is", No_3)
+print("Finally, the thired inputted number is", No_1)
